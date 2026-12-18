@@ -35,3 +35,9 @@ This project made using the following technologies:
 12) Ubuntu 20.04
 
 
+
+## Current academy website
+
+This repository documents the original online store. The [current Mavlayev Academy site](https://imbarber.com/) focuses on courses, inquiries and appointments.
+
+לקריאה על הגרסה הנוכחית של האתר ראו את [תיאור פרויקט האקדמיה](https://www.alondev.com/he/work/mavlayev-academy/).
